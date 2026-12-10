@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f8fa">
+<meta name="description" content="RYU MOO KATA Staff Hub - รวมลิงก์สั่งอาหารทุกโต๊ะ">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<title>ริวหมูกะทะ | Staff Hub</title>
+<style>
+:root{--bg:#f3f5f8;--surface:#fff;--ink:#172033;--muted:#788397;--line:#e6eaf0;--accent:#e65b43;--accent-soft:#fff0ed;--green:#23966b;--shadow:0 8px 24px rgba(25,39,65,.06);--radius:16px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Kanit",Tahoma,system-ui,sans-serif}button,input{font:inherit}button{cursor:pointer}.app{max-width:1440px;margin:auto;min-height:100vh}.topbar{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 28px;position:sticky;top:0;z-index:5}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px}.brandmark{width:36px;height:36px;border:1.5px solid #d94f45;border-radius:11px;display:grid;place-items:center;color:#d94f45;font-weight:900}.top-actions{display:flex;align-items:center;gap:10px}.top-actions button,.navbtn{border:0;background:transparent;color:var(--muted);padding:10px 13px;border-radius:10px}.top-actions button:hover,.navbtn.active{background:var(--accent-soft);color:var(--accent)}.layout{display:grid;grid-template-columns:230px 1fr;gap:22px;padding:24px}.sidebar{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:12px;height:max-content;position:sticky;top:90px}.side-title{font-size:12px;color:var(--muted);padding:10px 12px 8px}.navbtn{width:100%;display:flex;align-items:center;gap:11px;text-align:left;margin:3px 0;font-size:14px}.navbtn.active{font-weight:700}.dot{width:9px;height:9px;border-radius:50%;background:var(--zone)}.main{min-width:0}.welcome{display:flex;justify-content:space-between;align-items:flex-end;margin:4px 0 20px}.eyebrow{font-size:12px;letter-spacing:.08em;color:var(--muted);font-weight:700}.welcome h1{font-size:26px;margin:5px 0 4px}.welcome p{margin:0;color:var(--muted);font-size:14px}.pill{border:1px solid var(--line);background:#fff;padding:8px 12px;border-radius:999px;color:var(--muted);font-size:12px}.searchrow{display:flex;gap:10px;margin-bottom:18px}.searchbox{flex:1;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 14px;min-height:46px}.searchbox input{border:0;outline:0;width:100%;background:transparent;color:var(--ink)}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:11px 15px;border-radius:11px;font-weight:650;font-size:13px}.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}.btn.soft{background:var(--accent-soft);border-color:#ffd8d0;color:var(--accent)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:22px}.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 8px rgba(25,39,65,.02)}.stat strong{font-size:25px;display:block;margin-top:5px}.stat small{color:var(--muted)}.stat-icon{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--zonebg);color:var(--zone);font-weight:800}.section-head{display:flex;align-items:center;justify-content:space-between;margin:22px 0 12px}.section-head h2{font-size:17px;margin:0}.table-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.table-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:84px;transition:.15s;box-shadow:0 2px 8px rgba(25,39,65,.025)}.table-card:hover{transform:translateY(-2px);border-color:#f2a394;box-shadow:var(--shadow)}.table-card:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #f6b4a8;outline-offset:2px}.table-name{font-weight:750;font-size:15px}.table-meta{font-size:11px;color:var(--muted);margin-top:5px}.table-arrow{width:32px;height:32px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:18px}.zone-label{display:flex;align-items:center;gap:9px}.zone-count{font-size:12px;color:var(--muted)}.recent{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px;display:flex;align-items:center;justify-content:space-between;gap:12px}.recent-left{display:flex;align-items:center;gap:12px}.recent-icon{width:40px;height:40px;border-radius:12px;background:#f1f4f8;display:grid;place-items:center;color:#64748b}.recent-title{font-weight:750}.recent-sub{font-size:12px;color:var(--muted);margin-top:3px}.empty{padding:24px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:14px}.hidden{display:none!important}.footer{color:#9aa3b2;text-align:center;font-size:11px;padding:24px}.mobile-bottom{display:none}.modal-backdrop{position:fixed;inset:0;background:rgba(15,23,42,.42);z-index:20;display:grid;place-items:center;padding:16px}.modal{background:#fff;width:min(620px,100%);max-height:90vh;overflow:auto;border-radius:18px;padding:20px;box-shadow:0 24px 70px rgba(0,0,0,.2)}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.modal-head h2{margin:0;font-size:19px}.close{border:0;background:#f1f3f6;border-radius:9px;width:34px;height:34px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:12px;color:var(--muted);font-weight:700}.field input{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;outline:none}.setting-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.switch{appearance:none;width:42px;height:24px;border-radius:99px;background:#cbd2dc;position:relative;cursor:pointer;flex:none}.switch:checked{background:var(--green)}.switch:before{content:"";position:absolute;width:18px;height:18px;background:white;border-radius:50%;top:3px;left:3px;transition:.15s}.switch:checked:before{left:21px}.small{font-size:11px;color:var(--muted)}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#172033;color:#fff;padding:11px 16px;border-radius:10px;font-size:13px;z-index:40;box-shadow:var(--shadow)}.danger{color:#c24136}.install-hint{background:#fff8e9;border:1px solid #f5e4b9;border-radius:12px;padding:12px;color:#775b20;font-size:12px;margin-top:14px}
+@media(max-width:900px){.layout{grid-template-columns:1fr;padding:16px}.sidebar{position:static;display:flex;overflow:auto;gap:5px;padding:7px}.side-title{display:none}.navbtn{width:auto;white-space:nowrap;margin:0}.stats{grid-template-columns:repeat(2,1fr)}.table-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topbar{padding:0 16px}.welcome h1{font-size:22px}}
+@media(max-width:560px){.topbar{height:58px;padding:0 14px}.brand{font-size:16px}.brandmark{width:32px;height:32px}.top-actions .desktop-only{display:none}.layout{padding:14px 12px 84px;gap:12px}.sidebar{border-radius:12px}.welcome{align-items:flex-start;flex-direction:column;gap:10px;margin:6px 2px 16px}.welcome h1{font-size:21px}.searchrow{gap:7px}.searchrow .btn{padding:10px}.stats{gap:8px;margin-bottom:18px}.stat{padding:12px}.stat strong{font-size:22px}.stat small{font-size:11px}.table-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.table-card{padding:12px;min-height:76px}.table-name{font-size:13px}.table-meta{font-size:10px}.table-arrow{width:28px;height:28px}.section-head{margin:18px 2px 10px}.section-head h2{font-size:15px}.recent{align-items:flex-start;flex-direction:column}.recent .btn{width:100%}.mobile-bottom{display:flex;position:fixed;bottom:0;left:0;right:0;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:9px 12px calc(9px + env(safe-area-inset-bottom));z-index:10;gap:8px}.mobile-bottom button{flex:1}.footer{padding:12px}.pill{font-size:11px}}
+
+/* Playful Ryu refresh */
+:root{--bg:#fff8ee;--surface:#fff;--ink:#342b29;--muted:#94847c;--line:#f1e5d9;--accent:#ef654e;--accent-soft:#fff0e9;--green:#4aab83;--shadow:0 10px 28px rgba(126,79,48,.09);--radius:20px}
+body{background:radial-gradient(circle at 8% 4%,#fff0d9 0,transparent 24%),radial-gradient(circle at 96% 18%,#fce5dc 0,transparent 22%),var(--bg);color:var(--ink)}
+.topbar{background:rgba(255,251,246,.92);backdrop-filter:blur(14px);border-bottom:1px solid #f1e5d9}
+.brand{font-size:18px;letter-spacing:-.03em}.brandmark{background:#ef654e;color:#fff;border:0;border-radius:13px;box-shadow:0 5px 0 #d94e3b;transform:rotate(-4deg);font-size:11px}
+.layout{gap:18px}.sidebar{border:0;background:rgba(255,255,255,.78);box-shadow:var(--shadow);border-radius:20px}
+.navbtn{border-radius:13px;font-weight:600}.navbtn.active{background:#fff0e9;color:#e85d47}
+.welcome h1{font-size:29px;letter-spacing:-.045em}.eyebrow{color:#e4775f;letter-spacing:.12em}
+.pill{background:#fff;border-color:#f3e2d5;color:#8e766b}
+.searchbox{border:1.5px solid #f1e5d9;border-radius:15px;box-shadow:0 4px 12px rgba(126,79,48,.035)}
+.searchbox:focus-within{border-color:#f3a08e;box-shadow:0 0 0 4px #fff0e9}
+.btn{border-radius:13px;border-color:#f0e3d8;background:#fff;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 14px rgba(126,79,48,.08)}
+.btn.primary{background:#ef654e;border-color:#ef654e;box-shadow:0 4px 0 #d94e3b}
+.btn.primary:active{transform:translateY(2px);box-shadow:0 2px 0 #d94e3b}
+.stat{border:0;border-radius:18px;box-shadow:var(--shadow);padding:17px}
+.stat-icon{border-radius:14px;font-size:15px}
+.section-head h2{letter-spacing:-.025em}
+.table-card{border:1.5px solid #f3e8df;border-radius:17px;box-shadow:0 5px 15px rgba(126,79,48,.045);min-height:88px}
+.table-card:hover{border-color:#f4a08f;box-shadow:0 12px 22px rgba(126,79,48,.10)}
+.table-name{letter-spacing:-.02em}.table-arrow{border-radius:11px;font-weight:800}
+.recent{border:0;border-radius:18px;box-shadow:var(--shadow)}
+.recent-icon{background:#fff0e9;color:#e85d47;border-radius:13px}
+.sidebar .side-title{font-weight:800;letter-spacing:.08em}
+.modal{border-radius:22px;box-shadow:0 24px 80px rgba(71,43,30,.22)}
+.modal-backdrop{backdrop-filter:blur(5px)}
+.field input{border-radius:12px;background:#fffdfb}
+.install-hint{background:#fff7df;border-color:#f5e6b6;border-radius:14px}
+.mobile-bottom{background:rgba(255,251,246,.94);backdrop-filter:blur(14px);border-color:#f1e5d9}
+
+@media(max-width:560px){.welcome h1{font-size:24px}.layout{padding-top:13px}.stats{gap:9px}.stat{border-radius:16px}.table-card{border-radius:16px;min-height:78px}}
+
+
+/* Force Kanit across the entire app (including dynamically-created UI) */
+html, body, body * {
+  font-family: "Kanit", sans-serif !important;
+}
+body {
+  font-weight: 400;
+}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="brand"><div class="brandmark">RYU</div><span>ริวหมูกะทะ</span></div>
+  <div class="top-actions">
+    <button class="desktop-only navbtn active" id="homeTop">▦ &nbsp;จัดการโต๊ะ</button>
+    <button class="desktop-only" id="settingsTop">⚙ &nbsp;ตั้งค่า</button>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="side-title">เมนูหลัก</div>
+    <button class="navbtn active" data-zone="all"><span>▦</span> ภาพรวมทุกโซน</button>
+    <button class="navbtn" data-zone="woodtop"><span class="dot" style="--zone:#347bc4"></span> ไม้บน</button>
+    <button class="navbtn" data-zone="woodbottom"><span class="dot" style="--zone:#23966b"></span> ไม้ล่าง</button>
+    <button class="navbtn" data-zone="cementshade"><span class="dot" style="--zone:#d18c35"></span> ปูนร่ม</button>
+    <button class="navbtn" data-zone="cementout"><span class="dot" style="--zone:#8765b7"></span> ปูนนอก</button>
+  </aside>
+  <main class="main">
+    <div class="welcome">
+      <div><div class="eyebrow">RYU MOO KATA · เลือกโต๊ะกัน</div><h1 id="pageTitle">หิวแล้วเลือกโต๊ะเลย</h1><p>แตะโต๊ะปุ๊บ ไปหน้าสั่งอาหารปั๊บ</p></div>
+      <span class="pill" id="totalPill">ทั้งหมด 35 โต๊ะ</span>
+    </div>
+    <div class="searchrow">
+      <div class="searchbox"><span style="color:#98a2b3">⌕</span><input id="search" placeholder="ค้นหาโซนหรือหมายเลขโต๊ะ เช่น ปูนนอก 1" autocomplete="off"></div>
+      <button class="btn" id="clearSearch">ล้าง</button>
+    </div>
+    <div class="stats" id="stats"></div>
+    <section id="recentSection">
+      <div class="section-head"><h2>โต๊ะที่เปิดล่าสุด</h2><span class="small">บันทึกแยกตามอุปกรณ์</span></div>
+      <div class="recent" id="recent"></div>
+    </section>
+    <div id="zones"></div>
+    <div class="footer">RYU MOO KATA · STAFF QUICK ACCESS</div>
+  </main>
+</div>
+<div class="mobile-bottom">
+  <button class="btn" id="mobileHome">⌂ &nbsp;หน้าโต๊ะ</button>
+  <button class="btn" id="mobileSettings">⚙ &nbsp;ตั้งค่าลิงก์</button>
+</div>
+</div>
+<div id="modalRoot"></div><div id="toast" class="toast hidden"></div>
+<script>
+const BASE={store_id:"S002610253753052866",table_version:"ojdqGglytteOdPwtF1796054549150",app_version:"V2.15.0",dining_code:"default"};
+const zones=[
+ {id:"woodtop",name:"ไม้บน",color:"#347bc4",bg:"#edf5ff",tables:[["ไม้บน 1",1030,true],["ไม้บน 2",1031,true],["ไม้บน 3",1032,true],["ไม้บน 4",1034,true],["ไม้บน 5",1035,true],["ไม้บน 6",1033,false],["ไม้บน 7",1036,false]]},
+ {id:"woodbottom",name:"ไม้ล่าง",color:"#23966b",bg:"#eaf8f1",tables:Array.from({length:10},(_,i)=>[`ไม้ล่าง ${i+1}`,1037+i,true])},
+ {id:"cementshade",name:"ปูนร่ม",color:"#d18c35",bg:"#fff6e8",tables:[[ "ปูนร่ม 1",1011,true],["ปูนร่ม 2",1012,true]]},
+ {id:"cementout",name:"ปูนนอก",color:"#8765b7",bg:"#f4effb",tables:Array.from({length:16},(_,i)=>[`ปูนนอก ${i+1}`,1014+i,true])}
+];
+const KEY="ryu_staff_hub_v1";
+let state=loadState(),activeZone="all",query="";
+function loadState(){try{return JSON.parse(localStorage.getItem(KEY))||{tables:{},recent:null,pinHash:null}}catch{return {tables:{},recent:null,pinHash:null}}}
+function save(){localStorage.setItem(KEY,JSON.stringify(state))}
+function allTables(){return zones.flatMap(z=>z.tables.map(([name,id,defaultVisible])=>{let s=state.tables[id]||{};return {name,id,zone:z,visible:s.visible??defaultVisible,url:s.url||makeUrl(id)}}))}
+function makeUrl(id){const u=new URL("https://qr_order-c1og21.th.biot-apps.com/root/qrorder");u.search=new URLSearchParams({...BASE,table_number:String(id)}).toString();return u.toString()}
+function showToast(t){const el=document.getElementById("toast");el.textContent=t;el.classList.remove("hidden");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.add("hidden"),2300)}
+function openTable(t){state.recent={name:t.name,id:t.id,url:t.url};save();renderRecent();window.open(t.url,"_blank","noopener")}
+function render(){
+ const tables=allTables(),visible=tables.filter(t=>t.visible);
+ document.getElementById("totalPill").textContent=`แสดง ${visible.length} / ${tables.length} โต๊ะ`;
+ document.getElementById("stats").innerHTML=zones.map(z=>{const count=allTables().filter(t=>t.zone.id===z.id&&t.visible).length;return `<div class="stat" style="--zone:${z.color};--zonebg:${z.bg}"><div><small>${z.name}</small><strong>${count}<span style="font-size:12px;color:#98a2b3;font-weight:500"> / ${z.tables.length}</span></strong><small>โต๊ะที่แสดง</small></div><div class="stat-icon">${z.name.slice(0,1)}</div></div>`}).join("");
+ renderRecent();
+ const target=document.getElementById("zones");
+ const selected=activeZone==="all"?zones:zones.filter(z=>z.id===activeZone);
+ let out="";
+ selected.forEach(z=>{
+  let ts=allTables().filter(t=>t.zone.id===z.id&&t.visible);
+  if(query)ts=ts.filter(t=>t.name.toLowerCase().includes(query.toLowerCase())||String(t.id).includes(query));
+  if(activeZone!=="all"||!query||ts.length)out+=`<section><div class="section-head"><div class="zone-label"><span class="dot" style="--zone:${z.color}"></span><h2>${z.name}</h2><span class="zone-count">${ts.length} โต๊ะ</span></div><button class="btn" onclick="selectZone('${z.id}')">ดูโซน</button></div>${ts.length?`<div class="table-grid">${ts.map(t=>`<button class="table-card" onclick="openById(${t.id})"><div><div class="table-name">${t.name}</div><div class="table-meta">รหัสโต๊ะ ${t.id}</div></div><span class="table-arrow">›</span></button>`).join("")}</div>`:`<div class="empty">ไม่พบโต๊ะที่ตรงกับการค้นหาในโซนนี้</div>`}</section>`;
+ });
+ if(!out)out='<div class="empty">ไม่พบโต๊ะที่ค้นหา</div>';
+ target.innerHTML=out;
+ document.querySelectorAll("[data-zone]").forEach(b=>b.classList.toggle("active",b.dataset.zone===activeZone));
+ document.getElementById("pageTitle").textContent=activeZone==="all"?"จัดการโต๊ะอาหาร":zones.find(z=>z.id===activeZone).name;
+}
+function renderRecent(){const el=document.getElementById("recent");const r=state.recent;if(!r){el.innerHTML='<div class="recent-icon">↗</div><div class="recent-title">ยังไม่มีประวัติการเปิดโต๊ะ</div>';return}el.innerHTML=`<div class="recent-left"><div class="recent-icon">↗</div><div><div class="recent-title">${r.name}</div><div class="recent-sub">รหัสโต๊ะ ${r.id}</div></div></div><button class="btn primary" onclick="openById(${r.id})">เปิดอีกครั้ง ↗</button>`}
+function openById(id){const t=allTables().find(x=>x.id===id);if(!t)return;if(!t.url){showToast("ยังไม่ได้ตั้งค่าลิงก์โต๊ะนี้");return}openTable(t)}
+function selectZone(id){activeZone=id;render();window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelectorAll("[data-zone]").forEach(b=>b.addEventListener("click",()=>selectZone(b.dataset.zone)));
+document.getElementById("search").addEventListener("input",e=>{query=e.target.value.trim();render()});
+document.getElementById("clearSearch").onclick=()=>{document.getElementById("search").value="";query="";render()};
+function openSettings(){showPinGate()}
+function showPinGate(){const has=!!state.pinHash;modal(`<div class="modal-head"><h2>เข้าสู่หน้าตั้งค่า</h2><button class="close" onclick="closeModal()">×</button></div><p class="small">${has?"กรอกรหัส PIN ผู้ดูแล":"ตั้งรหัส PIN สำหรับผู้ดูแลครั้งแรก"}</p><div class="field"><label>${has?"รหัส PIN":"กำหนด PIN ใหม่ (อย่างน้อย 4 หลัก)"}</label><input id="pinInput" type="password" inputmode="numeric" maxlength="12" placeholder="กรอกรหัส PIN"></div><div class="field" id="pinConfirmWrap" ${has?'style="display:none"':""}><label>ยืนยัน PIN</label><input id="pinConfirm" type="password" inputmode="numeric" maxlength="12" placeholder="กรอก PIN อีกครั้ง"></div><button class="btn primary" style="width:100%" onclick="verifyPin()">${has?"เข้าสู่ระบบ":"บันทึก PIN และเข้าสู่ตั้งค่า"}</button><p class="small">หมายเหตุ: PIN ในรุ่นทดลองนี้เก็บในเบราว์เซอร์ของอุปกรณ์นี้</p>`)}
+async function hashPin(pin){const data=new TextEncoder().encode(pin);const hash=await crypto.subtle.digest("SHA-256",data);return [...new Uint8Array(hash)].map(b=>b.toString(16).padStart(2,"0")).join("")}
+async function verifyPin(){const pin=document.getElementById("pinInput").value;if(pin.length<4){showToast("PIN ต้องมีอย่างน้อย 4 หลัก");return}if(state.pinHash){if(await hashPin(pin)!==state.pinHash){showToast("รหัส PIN ไม่ถูกต้อง");return}}else{const c=document.getElementById("pinConfirm").value;if(pin!==c){showToast("PIN ยืนยันไม่ตรงกัน");return}state.pinHash=await hashPin(pin);save()}renderSettings()}
+function renderSettings(){const ts=allTables();modal(`<div class="modal-head"><h2>ตั้งค่าลิงก์และการแสดงโต๊ะ</h2><button class="close" onclick="closeModal()">×</button></div><p class="small">ปิดสวิตช์เพื่อซ่อนโต๊ะจากหน้าเลือกโต๊ะ ข้อมูลและ URL จะไม่ถูกลบ</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0"><button class="btn" onclick="exportData()">ส่งออกข้อมูล</button><button class="btn" onclick="document.getElementById('importFile').click()">นำเข้าข้อมูล</button><input id="importFile" type="file" accept="application/json" hidden onchange="importData(event)"></div>${zones.map(z=>`<h3 style="font-size:14px;margin:18px 0 5px;color:${z.color}">${z.name}</h3>${ts.filter(t=>t.zone.id===z.id).map(t=>`<div class="setting-row"><div style="min-width:100px"><strong style="font-size:13px">${t.name}</strong><div class="small">ID ${t.id}</div></div><button class="btn" onclick="editUrl(${t.id})">แก้ไข URL</button><input class="switch" type="checkbox" ${t.visible?"checked":""} aria-label="แสดง ${t.name}" onchange="toggleTable(${t.id},this.checked)"></div>`).join("")}`).join("")}<div class="install-hint">รุ่นนี้เก็บการตั้งค่าในอุปกรณ์ที่ใช้อยู่ หากต้องการให้หลายเครื่องเห็นข้อมูลตรงกัน ต้องเชื่อมฐานข้อมูลออนไลน์ก่อน</div><div style="margin-top:14px"><button class="btn danger" onclick="changePin()">เปลี่ยน PIN ผู้ดูแล</button></div>`)}
+function editUrl(id){const t=allTables().find(x=>x.id===id);modal(`<div class="modal-head"><h2>แก้ไขลิงก์ ${t.name}</h2><button class="close" onclick="renderSettings()">×</button></div><div class="field"><label>URL สำหรับโต๊ะนี้</label><input id="urlInput" value="${escapeAttr(t.url)}" placeholder="https://..."></div><p class="small">ระบบจะใช้ URL ที่บันทึกนี้โดยตรง ไม่แก้ไขรหัสโต๊ะให้อัตโนมัติ</p><button class="btn primary" style="width:100%" onclick="saveUrl(${id})">บันทึกลิงก์</button>`)}
+function saveUrl(id){const v=document.getElementById("urlInput").value.trim();try{const u=new URL(v);if(u.protocol!=="https:")throw 0;state.tables[id]={...(state.tables[id]||{}),url:u.toString()};save();renderSettings();showToast("บันทึกลิงก์แล้ว")}catch{showToast("กรุณาตรวจสอบ URL ให้ถูกต้อง (ต้องเป็น https)")}}
+function toggleTable(id,v){state.tables[id]={...(state.tables[id]||{}),visible:v};save();render();renderSettings();showToast(v?"แสดงโต๊ะแล้ว":"ซ่อนโต๊ะแล้ว")}
+async function changePin(){modal(`<div class="modal-head"><h2>เปลี่ยน PIN</h2><button class="close" onclick="renderSettings()">×</button></div><div class="field"><label>PIN ปัจจุบัน</label><input id="oldPin" type="password" inputmode="numeric"></div><div class="field"><label>PIN ใหม่</label><input id="newPin" type="password" inputmode="numeric"></div><div class="field"><label>ยืนยัน PIN ใหม่</label><input id="newPin2" type="password" inputmode="numeric"></div><button class="btn primary" style="width:100%" onclick="saveNewPin()">บันทึก</button>`)}
+async function saveNewPin(){if(await hashPin(document.getElementById("oldPin").value)!==state.pinHash){showToast("PIN ปัจจุบันไม่ถูกต้อง");return}const a=document.getElementById("newPin").value,b=document.getElementById("newPin2").value;if(a.length<4||a!==b){showToast("ตรวจสอบ PIN ใหม่อีกครั้ง");return}state.pinHash=await hashPin(a);save();renderSettings();showToast("เปลี่ยน PIN แล้ว")}
+function exportData(){const blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="ryu-moo-kata-settings.json";a.click();URL.revokeObjectURL(a.href)}
+function importData(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(!d.tables||typeof d.tables!=="object")throw 0;state={...state,...d};save();renderSettings();showToast("นำเข้าข้อมูลแล้ว")}catch{showToast("ไฟล์ข้อมูลไม่ถูกต้อง")}};r.readAsText(f)}
+function escapeAttr(s){return String(s).replaceAll("&","&amp;").replaceAll('"',"&quot;").replaceAll("<","&lt;").replaceAll(">","&gt;")}
+function modal(content){document.getElementById("modalRoot").innerHTML=`<div class="modal-backdrop" onclick="if(event.target===this)closeModal()"><div class="modal">${content}</div></div>`}
+function closeModal(){document.getElementById("modalRoot").innerHTML=""}
+document.getElementById("settingsTop").onclick=openSettings;document.getElementById("mobileSettings").onclick=openSettings;
+document.getElementById("homeTop").onclick=()=>selectZone("all");document.getElementById("mobileHome").onclick=()=>selectZone("all");
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
+render();
+</script>
+</body></html>
