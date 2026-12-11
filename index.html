@@ -299,7 +299,19 @@ function modal(content){document.getElementById("modalRoot").innerHTML=`<div cla
 function closeModal(){document.getElementById("modalRoot").innerHTML=""}
 document.getElementById("settingsTop").onclick=openSettings;document.getElementById("mobileSettings").onclick=openSettings;
 document.getElementById("homeTop").onclick=()=>selectZone("all");document.getElementById("mobileHome").onclick=()=>selectZone("all");
-if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
+// Update-aware service worker registration: check for a new worker on each visit.
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+  window.addEventListener("load", async () => {
+    try {
+      const registration = await navigator.serviceWorker.register("./sw.js", {
+        updateViaCache: "none"
+      });
+      await registration.update();
+    } catch (error) {
+      console.warn("STAFF HUB update check failed:", error);
+    }
+  });
+}
 render();
 </script>
 
